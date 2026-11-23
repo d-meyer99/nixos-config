@@ -47,6 +47,7 @@ with pkgs; [
   sqlite-interactive
   tree-sitter
   typst
+  python315
 
   # Formatters
   stylua
