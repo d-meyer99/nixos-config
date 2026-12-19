@@ -255,6 +255,10 @@ in
           always = true;
           notification = false;
         }
+        {
+          command = "gnome-keyring-daemon --start --components=secrets";
+          notification = false;
+        }
       ];
     };
 

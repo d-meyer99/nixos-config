@@ -48,5 +48,22 @@
   system.autoUpgrade.enable = true;
   system.autoUpgrade.allowReboot = false;
 
+  services.gnome.gnome-keyring.enable = true;
+  security.pam.services.lightdm.enableGnomeKeyring = true;
+
+  programs.nix-ld = {
+    enable = true;
+    libraries = with pkgs; [ libsecret ];
+  };
+
+  systemd.services.lumo-vault-key = {
+    description = "Intall lumo-tamer vault key into /run";
+    wantedBy = [ "multi-user.target" ];
+    serviceConfig.Type = "oneshot";
+    script = ''
+      install -D -m 600 -o dm /home/dm/.pckgs/lumo-tamer/secrets/vault-key /run/secrets/lumo-vault-key
+    '';
+  };
+
   virtualisation.virtualbox.guest.enable = true;
 }

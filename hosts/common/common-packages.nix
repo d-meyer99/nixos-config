@@ -48,6 +48,12 @@ with pkgs; [
   tree-sitter
   typst
   python315
+  gnome-keyring
+  libsecret
+  gnumake
+  uv
+  gnupg
+  codex
 
   # Formatters
   stylua

@@ -5,7 +5,9 @@
 
   home.stateVersion = "24.05"; # Please read the comment before changing.
 
-  home.sessionPath = [ ];
+  home.sessionPath = [
+    "$HOME/.npm-global/bin"
+  ];
 
   home.sessionVariables.EDITOR = "nvim";
   home.sessionVariables.WLR_NO_HARDWARE_CURSORS = "1";
