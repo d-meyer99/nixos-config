@@ -54,6 +54,7 @@ with pkgs; [
   uv
   gnupg
   codex
+  pay-respects
 
   # Formatters
   stylua

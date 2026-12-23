@@ -8,6 +8,9 @@ in
     enableCompletion = true;
     enableAutosuggestions = true;
     shellAliases = aliases;
+    initContent = ''
+      eval "$(pay-respects zsh --alias)"
+    '';
     loginExtra = ''
       dbus-run-session Hyprland
     '';

@@ -28,6 +28,9 @@
     "flakes"
   ];
 
+  # The VM's IPv6 route is unreliable; use IPv4 for network access.
+  networking.enableIPv6 = false;
+
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
 

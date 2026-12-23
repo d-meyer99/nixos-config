@@ -34,5 +34,5 @@ fi
 if [[ -z $TMUX ]]; then
     tmux a -t "$project";
 else
-    tmux switch -t "$project";
+    tmux switch-client -t "$project";
 fi
